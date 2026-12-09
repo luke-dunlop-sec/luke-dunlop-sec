@@ -1,6 +1,6 @@
 # Luke Dunlop — Cybersecurity Portfolio
 
-Hi, I'm Luke — a cybersecurity professional in transition, currently working as a Service Desk Officer at Latrobe Regional Health while building toward a SOC Analyst role.
+Hi, I'm Luke — a cybersecurity professional in transition, currently working as a Service Desk Officer while building toward a SOC Analyst role.
 
 This repository holds my hands-on investigation write-ups, lab reports, and project work as I build practical experience alongside my certifications.
 
